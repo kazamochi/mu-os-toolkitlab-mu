@@ -5,8 +5,6 @@
 .icon{border:0;background:transparent;color:#fff;cursor:pointer;padding:10px 4px;border-radius:8px;font-size:13px;line-height:1.35;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .icon:hover,.icon:focus{background:rgba(255,255,255,.18);outline:2px solid rgba(255,255,255,.7)}
 .icon .glyph{display:block;font-size:30px;margin-bottom:6px}
-#unported{position:absolute;left:16px;bottom:14px;max-width:min(680px,calc(100% - 32px));background:rgba(255,255,255,.92);border:1px solid #aebbc1;border-radius:8px;padding:8px 12px;font-size:12px}
-#unported h2{font-size:13px;margin:0 0 4px}#unported p{margin:0;color:#44515c;line-height:1.6}
 .window{position:absolute;width:min(560px,calc(100vw - 16px));max-height:calc(100dvh - 104px);background:#f4f6f7;border:1px solid #7d8b93;border-radius:10px;box-shadow:0 14px 36px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden}
 .titlebar{height:38px;flex:0 0 38px;display:flex;align-items:center;gap:8px;padding:0 8px 0 12px;background:#e7edf0;border-bottom:1px solid #c3ced3;cursor:move;touch-action:none;user-select:none}
 .titlebar strong{flex:1;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -22,4 +20,4 @@
 #taskbar{height:48px;display:flex;align-items:center;gap:8px;padding:6px 8px;background:#eef2f3;border-top:1px solid #aebbc1}
 #startBtn,.task{height:34px;padding:0 12px;border:1px solid #aebbc1;background:#fff;border-radius:6px;cursor:pointer;font:inherit}
 #tasks{display:flex;gap:6px;overflow-x:auto}.task.active{background:#d8ebe7;border-color:#2f7d73}
-@media(max-width:640px){#icons{grid-template-columns:repeat(3,1fr);max-width:none}.window{left:8px!important;width:calc(100vw - 16px)}#unported{display:none}.row{grid-template-columns:1fr}}
+@media(max-width:640px){#icons{grid-template-columns:repeat(3,1fr);max-width:none}.window{left:8px!important;width:calc(100vw - 16px)}.row{grid-template-columns:1fr}}

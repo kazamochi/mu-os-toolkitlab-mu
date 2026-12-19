@@ -8,8 +8,6 @@ const tools=[
  {id:'net',name:'速度チェッカー',glyph:'◎',desc:'遅延・下り・上りを測定'},
  {id:'warp',name:'ワープシェア',glyph:'⇄',desc:'P2Pでファイル1つを送受信'},
 ];
-const unported=['GIF Converter','動画変換','背景消し（eraser）','画質補正（enhancer）','ベクター化','アズールレーン','カードゲーム','認知ラボ','異常モニター','Japan Pulse','ミニゲーム','クリエイター'];
-$('#unportedList').textContent=unported.join(' / ');
 let z=10; const openWins=new Map();
 function clock(){ $('#clock').textContent=new Date().toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
 clock(); setInterval(clock,30000);
